@@ -1,2 +1,2 @@
 # Famous.ai
-JanusCreationsHub
+JanusCreations
